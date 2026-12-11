@@ -46,7 +46,7 @@
     "@vitejs/plugin-react": "^5.1.0",
     "@vitest/browser-playwright": "^4.1.12",
     "@vitest/coverage-v8": "^4.1.12",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "eslint": "^10.14.0",
     "eslint-plugin-react-hooks": "^7.0.0",
     "globals": "^17.0.0",
